@@ -1,0 +1,829 @@
+{
+  "home": {
+    "find_cars": "Find cars for sale and for rent near you",
+    "vehicles_available": "Vehicles Available",
+    "view_showrooms": "View Car Showrooms",
+    "contact_us": "Contact Us"
+},
+  "whyChoose": {
+    "brandName": "Our platform",
+    "description1": "At ",
+    "description2":" We're revolutionizing car trading in Syria. Whether you're buying or selling, we offer a seamless, secure experience with competitive pricing and exclusive offers on both new and pre-owned vehicles.",
+    "callToAction1": "Are you a dealership or private seller?",
+    "callToAction2": "You've come to the right marketplace.",
+    "joinButton": "Join Our Network",
+    "carAltText": "Premium vehicles available on our platform"
+  },
+  "features": {
+    "inventory": {
+      "title": "Diverse Inventory",
+      "description": "Wide selection of vehicles for every need and budget"
+    },
+    "search": {
+      "title": "Smart Search",
+      "description": "Advanced filters and comparison tools"
+    },
+    "value": {
+      "title": "Best Value",
+      "description": "Competitive pricing with exclusive deals"
+    },
+    "support": {
+      "title": "24/7 Support",
+      "description": "Dedicated assistance at every step"
+    }
+  },
+  "comparison": {
+    "title": "Car Comparison",
+    "subtitle": "Compare two cars side by side",
+    "selectFields": "Select Fields",
+    "specifications": "Car Specifications",
+    "remove": "Remove",
+    "noCars": "No cars selected for comparison",
+    "attributes": {
+      "image": "Image",
+      "brand": "Brand",
+      "model": "Model",
+      "year": "Year of Manufacture",
+      "price": "Price",
+      "bodyType": "Body Type",
+      "fuelType": "Fuel Type",
+      "mileage": "Mileage",
+      "cylinders": "Cylinders",
+      "engineCC": "Engine CC",
+      "transmission": "Transmission",
+      "seats": "Seats",
+      "status": "Status",
+      "driveType": "Drive Type",
+      "color": "Color",
+      "lights": "Lights",
+      "seatType": "Seat type"
+    }
+  },
+  "showrooms": {
+    "title": "Car Showrooms",
+    "filter": {
+      "name": "Search by name",
+      "address": "Search by address"
+    },
+    "selectName": "Select showroom name",
+    "selectAddress": "Select location",
+    "noResults": "No showrooms found matching your criteria",
+    "showroom1": "My Cars",
+    "showroom2": "Khudra Trading Company",
+    "address1": "Damascus - Abbasieen",
+    "address2": "Damascus - Medan"
+  },
+  "common": {
+    "loading": "Loading...",
+    "delete": "Delete"
+  },
+  "errors": {
+    "loadFailed": "Failed to load car details",
+    "fetchShowrooms": "Error loading showrooms",
+    "showroomDetails": "Error loading showroom details",
+    "carsLoading": "Error loading cars",
+    "filterLoading": "Error loading filters",
+    "carSearchError": "Error loading car results"
+
+
+  },
+  
+  "search": {
+    "title": "Find Your Dream Car",
+    "filterPrompt": "Use filters and sorting to find your perfect car 🚗",
+    "filters": "Filters",
+    "sort": "Sort",
+    "sortOptions": {
+      "price": "Price",
+      "year": "Year",
+      "mileage": "Mileage",
+      "dateAdded": "Date Added"
+    },
+    "noResults": "No cars match your search criteria"
+  },
+
+  "filters": {
+    "noModelsAvailable": "No models available",
+    "title": "Search and Filter Cars",
+    "description": "Make changes to filters and click search when done",
+    "loadingBrands": "Loading brands...",
+    "errorLoadingBrands": "Error loading brands",
+    "brand": "Brand",
+    "model": "Model",
+    "fuelType": "Fuel Type",
+    "bodyType": "Body Type",
+    "status": "Status",
+    "yearFrom": "Year From",
+    "yearTo": "Year To",
+    "minPrice": "Min Price",
+    "maxPrice": "Max Price",
+    "priceRange": "Price Range",
+    "selectBrand": "Select Brand",
+    "selectModel": "Select Model",
+    "selectFuelType": "Select Fuel Type",
+    "selectBodyType": "Select Body Type",
+    "selectYearFrom": "Select Year From",
+    "selectYearTo": "Select Year To",
+    "searchCars": "Search Cars",
+    "reset": "Reset",
+    "close": "Close",
+    "apply": "Apply",
+    "statusOptions": {
+      "new": "New",
+      "used": "Used",
+      "certified": "Certified"
+    }
+  },
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "showroom": {
+    "ourCars": "Our Cars",
+    "availableCars": "Available Cars",
+    "contactUs": "Contact Us",
+    "defaultPhone": "Contact Number",
+    "noCarsAvailable": "No cars available in this showroom"
+  },
+  "section_titles": {
+    "explore": "explore by",
+    "body": "Body",
+    "brand": "Brand",
+    "our_services": "Our Services",
+    "top_showroom": "Top Showrooms",
+    "top_cars": "Top Cars",
+    "why_choose": "Why Choose Our Platform?",
+    "favorite": "Your favorites",
+    "faq": "Frequently Asked Questions",
+    "offers": "Our Offers"
+  },
+  "btn": {
+    "show_more": "Show More",
+    "show_less": "Show Less",
+    "details" :"View Details",
+    "contact_us":"Contact Us",
+    "join": "Join Our Journey"
+
+  },
+  "faq":{
+    "find": "Didn't find an answer to your question?"
+  },
+  "about": {
+    "title": "A New Chapter in Our Automotive Legacy",
+    "subtitle": "Building on 40 years of passion for cars",
+    "legacyTitle": "Our Automotive Heritage",
+    "legacyPart1": "While our dealership is new, our roots in the automotive world run deep. For over 40 years, our family has been immersed in the car industry - from mechanical workshops to parts distribution.",
+    "legacyPart2": "This wealth of experience now fuels our modern dealership, where we combine traditional values with contemporary service standards to deliver exceptional car buying experiences.",
+    "whyChooseUs": "Why Choose Our Dealership",
+    "experienceTitle": "Generations of Knowledge",
+    "experienceDesc": "Four decades in the industry means we understand cars inside out. We'll help you find the perfect vehicle with honest, expert advice.",
+    "customerTitle": "Family Values",
+    "customerDesc": "We treat every customer like family, because that's how we've done business for 40 years. Your satisfaction is our reputation.",
+    "qualityTitle": "Rigorous Standards",
+    "qualityDesc": "Every vehicle undergoes our 100-point inspection developed from decades of mechanical expertise.",
+    "roadmapTitle": "Our Automotive Journey",
+    "roadmap1Title": "40 Years of Automotive Excellence",
+    "roadmap1Desc": "Our family's deep roots in the car industry, from mechanical workshops to parts distribution, gave us unparalleled expertise we now bring to our dealership.",
+    "roadmap2Title": "New Dealership Launch",
+    "roadmap2Desc": "Established our modern showroom, combining decades of automotive knowledge with contemporary customer service standards.",
+    "roadmap3Title": "Expanding Our Offerings",
+    "roadmap3Desc": "Adding premium certified pre-owned vehicles and electric models to our inventory while maintaining our quality promise.",
+    "roadmap4Title": "Future Vision",
+    "roadmap4Desc": "Developing our service center and expanding to new locations while preserving our family business values.",
+    "visionTitle": "Our Vision for the Future",
+    "visionPart1": "While we honor our past, we're building a dealership for today's car buyers - with transparent pricing, digital convenience, and the latest models.",
+    "visionPart2": "Our goal is to blend our family's automotive wisdom with modern retail excellence to create your ideal car buying experience.",
+    "present": "Present"
+  },
+  "loading": "Loading...",
+  "cars": {
+    "sameBudget": "Cars in the same budget",
+    "selectedImage": "Selected car image",
+    "image": "Car image",
+    "showCarousel": "Show carousel",
+    "showAllImages": "Show all images"
+  },
+  "vehicle": {
+    "info": "Vehicle information",
+    "moreInfo": "More information",
+    "ownerInfo": "Owner information",
+    "bodyType": "Body type",
+    "yearManufacture": "Year of manufacture",
+    "yearRegistration": "Year of registration",
+    "mileage": "Mileage",
+    "cylinders": "Cylinders",
+    "engineCC": "Engine CC",
+    "transmission": "Transmission",
+    "doors": "Doors",
+    "seats": "Seats",
+    "fuelType": "Fuel type",
+    "color": "Color",
+    "driveType": "Drive type",
+    "price": "Price",
+    "status": "Status",
+    "notSpecified": "Not specified"
+  },
+  "price": {
+  "indicator": "Price Indicator",
+  "subtitle": "Car price comparison in the market",
+  "current": "Current Price",
+  "min": "Min Price",
+  "max": "Max Price",
+  "ofRange": "of range",
+  "aboveAvg": "above avg",
+  "belowAvg": "below avg",
+  "avg": "AVG",
+  "bestDeal": "Best deal in market",
+  "highEnd": "High-end pricing",
+  "expensiveWarning": "Higher than average!",
+  "expensiveAdvice": "This price is {{percent}}% ({{diff}}$) above market average, we recommend negotiating or looking for other offers",
+  "goodDeal": "Good deal!",
+  "goodDealAdvice": "This price is {{percent}}% ({{diff}}$) below market average, we recommend proceeding with purchase",
+  "fixedPrice": "Fixed Market Price",
+  "fixedPriceNote": "This vehicle has a fixed market price with no variation",
+  "marketPrice": "Market Price"
+},
+  "owner": "Owner",
+  "phoneNumber": "Phone number",
+  "location": "Location",
+  "contactUs": "Contact Us",
+  "showPhoneNumber": "Show Phone Number",
+  "addedToFavorites": "Added to Favorites",
+  "addToFavorite": "Add to Favorite",
+  "addedToComparison": "Added to Comparison",
+  "addToComparison": "Add to Comparison",
+  "shareWithFriends": "Share With Friends",
+  "linkCopied": "Link copied to clipboard!",
+  "join": {
+    "mainTitle": "Join Our Automotive Network",
+    "subtitle": "Premium solutions for private sellers and dealerships",
+    "individualOption": "Private Seller",
+    "individualDescription": "Sell your vehicle quickly, safely, and at the best market price",
+    "dealerOption": "Car Dealership",
+    "dealerDescription": "Expand your reach and optimize your sales with our professional tools",
+    "individualTitle": "Sell Your Vehicle With Confidence",
+    "dealerTitle": "Grow Your Dealership Business",
+    "howItWorks": "Simple 5-Step Process",
+    "backButton": "Back to options",
+    "whyChoose": "Why Our Platform Stands Out",
+    "learnMore": "Learn more",
+    "getStartedButton": "Get Started Today",
+    "ctaSubtext": "No commitment - Cancel anytime",
+    "individualStep1": "Complete your vehicle profile",
+    "individualStep2": "Upload professional photos",
+    "individualStep3": "Schedule a comprehensive inspection",
+    "individualStep4": "Receive competitive purchase offers",
+    "individualStep5": "Complete secure transaction",
+    "dealerStep1": "Register your dealership credentials",
+    "dealerStep2": "List your current inventory",
+    "dealerStep3": "Customize your premium profile",
+    "dealerStep4": "Connect with verified buyers",
+    "dealerStep5": "Monitor sales performance",
+    "individualFeature1": "Instant valuation based on market data",
+    "individualFeature2": "Professional photography guidance",
+    "individualFeature3": "Secure payment processing",
+    "individualFeature4": "Dedicated transaction support",
+    "dealerFeature1": "Advanced inventory management system",
+    "dealerFeature2": "Premium dealership profile page",
+    "dealerFeature3": "Real-time market analytics",
+    "dealerFeature4": "Targeted buyer matching",
+    "individualTestimonial": "Sold my car in 3 days at a price $2,000 above other offers. The process was seamless and secure.",
+    "individualTestimonialAuthor": "Sarah M., Private Seller",
+    "dealerTestimonial": "Our sales increased by 40% after joining. The platform brings serious buyers directly to us.",
+    "dealerTestimonialAuthor": "Ahmed K., Dealership Owner"
+  },
+
+  "services": {
+    "heading": "Our Services",
+    "subheading": "Comprehensive automotive solutions tailored to your needs",
+    "buy": {
+      "title": "Buy a Car",
+      "description": "Find your perfect vehicle from our extensive collection."
+    },
+    "sell": {
+      "title": "Sell Your Car",
+      "description": "Get the best value for your vehicle with our selling services."
+    },
+    "maintenance": {
+      "title": "Car Maintenance",
+      "description": "Professional servicing to keep your vehicle in top condition."
+    },
+    "rent": {
+      "title": "Car Rental",
+      "description": "Coming soon - Flexible rental options for your travel needs."
+    },
+    "parts": {
+      "title": "Auto Parts",
+      "description": "Coming soon - Genuine parts for all makes and models."
+    },
+    "support": {
+    "title": "24/7 Support",
+    "description": "Dedicated assistance whenever you need it"
+  }
+  },
+
+
+
+
+  "login": {
+    "welcome": "Welcome back!",
+    "title": "Sign In",
+    "form": {
+      "email": "Email Address",
+      "password": "Password",
+      "btn": "Sign In"
+    }
+  },
+  "authContext": {
+    "waiting": "Waiting...",
+    "desc": "We are preparing your profile, please wait a moment."
+  },
+  "slugs": {
+    "faq": "FAQ",
+    "sport": "Sport",
+    "deliveryTime": "Delivery Time",
+    "exc": "Exercise",
+    "target_mus": "Target Muscles",
+    "survey": "Survey",
+    "meal": "Meal",
+    "ingredient": "Ingredient",
+    "meal_plan": "Meal Plan",
+    "meal_type": "Meal Type",
+    "banner": "Banner",
+    "package": "Package",
+    "price": "Price",
+    "days": "Days",
+    "question": "Question",
+    "answer": "Answer",
+    "title": "Title",
+    "packageName": "Package Name",
+    "packageDesc": "Package Description",
+    "name": "Name",
+    "description": "Description"
+  },
+
+  "pricingForm": {
+    "price": "Price",
+    "title": "Title",
+    "numberOfDays": "Number Of Days"
+  },
+
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "home": "Home",
+    "users": "Users",
+    "all_users": "All Users",
+    "fin_man": "Finance Management",
+    "packages": "Packages",
+    "sub_man": "Subscription Management",
+    "fit_sub": "Fitness Subscriptions",
+    "food_sub": "Food Subscriptions",
+    "meals_man": "Meals Management",
+    "meals": "Meals",
+    "meal_plans": "Meal Plans",
+    "meal_types": "Meal Types",
+    "meal_ingred": "Inventory Management",
+    "delivery_times": "Delivery Times",
+    "week_man": "Week Management",
+    "chat": "Chat",
+    "workout_man": "Workout Management",
+    "exercises": "Exercises",
+    "all_ex": "All Exercises",
+    "create_ex": "Create Exercise",
+    "workouts": "Workouts",
+    "create_workout": "Create Workout",
+    "banner": "Banner",
+    "banners": "Banners",
+    "public": "Public",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "faq": "FAQ",
+    "sports": "Sports",
+    "user_req": "User Requests",
+    "workout_req": "Workout Requests",
+    "group_workout": "Group Workout",
+    "orders": "Orders"
+  },
+  "profile": {
+    "my": "My Profile",
+    "logout": "Logout"
+  },
+  "editor": {
+    "placeholder": "Start typing here..."
+  },
+  "gbtn": {
+    "save": "Save",
+    "create": "Create",
+    "update": "Update",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "remove": "Remove",
+    "manage": "Manage",
+    "edit": "Edit",
+    "deleting": "Deleting"
+  },
+  "click-tw": "click again to confirm action",
+  "global": {
+    "loading": "Loading",
+    "more": "More",
+    "group": "Group",
+    "person": "Personalized",
+    "personalized": "Personalized"
+  },
+  "delete_pop": {
+    "title": "Confirm Deletion of {{slug}}",
+    "desc": "Are you sure you want to delete this item? This action cannot be undone. Please confirm if you wish to proceed with removing the {{slug}}.",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  },
+  "edit_pop": {
+    "title": "Edit {{slug}}"
+  },
+  "faqForm": {
+    "ques": "Question",
+    "ans": "Answer"
+  },
+  "sports": {
+    "form": {
+      "title": "Sport Title",
+      "image": "Upload Sport Image",
+      "update": "Update Image"
+    }
+  },
+  "deliveryTime": {
+    "title": "Delivery Time",
+    "form": {
+      "title": "Delivery Time"
+    }
+  },
+  
+  "notification": {
+    "title": "Notification Title",
+    "body": "Notification Body",
+    "send": "Send Notification",
+    "send_act": "Send Notification"
+  },
+  "all_users": {
+    "create_user": "Create new user"
+  },
+  "gender": {
+    "male": "Male",
+    "female": "Female"
+  },
+  "userProfile": {
+    "setup_required": "Profile setup required",
+    "title": "Client Information",
+    "name": "Name",
+    "height": "Height",
+    "email": "Email",
+    "phone": "Phone",
+    "gender": "Gender",
+    "goal": "Goal",
+    "age": "Age",
+    "sport": "Sport",
+    "dietary": "Dietary Preferences",
+    "trainingLocation": "Training Location",
+    "sportDuration": "Training Duration",
+    "activation": {
+      "activate": "Activate",
+      "deactivate": "Deactivate"
+    },
+    "fit_sub": {
+      "title": "Fitness Subscription",
+      "package": "Package",
+      "sub_pan": "Subscription Plan",
+      "price": "Price",
+      "subsc_at": "Subscribed at",
+      "experid_on": "Expired On",
+      "renew": "The player should renew after {{days_left}} days"
+    },
+    "meal_sub": {
+      "title": "Meal Subscription",
+      "sub_info": "Subscription Information",
+      "start": "Start",
+      "end": "End",
+      "address": "Address",
+      "city": "City",
+      "street": "Street",
+      "building": "Building",
+      "postal": "Postal code",
+      "deliveryTime": "Delivery Time",
+      "state": "State"
+    },
+    "meal_selection": {
+      "title": "Meal Selection",
+      "day": "Day"
+    },
+    "sur_ans": {
+      "title": "Survey Answer"
+    }
+  },
+  "progressHistory": {
+    "title": "Progress History",
+    "weight": "Weight Progress"
+  },
+  "mealCard": {
+    "calories": "Calories",
+    "protien": "Protein",
+    "carb": "Carbohydrates",
+    "fats": "Fats",
+    "fiber": "Fiber",
+    "types": "Types",
+    "ingredient": "Ingredient"
+  },
+  "workout_man": {
+    "add": "Add Workout",
+    "nodata": "No workout here yet"
+  },
+  "workoutCrad": {
+    "level": "Level",
+    "duration": "Expected Duration"
+  },
+  "createUser": {
+    "title": "Create new user"
+  },
+  "addUser": {
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "phone": "Phone",
+    "role": "Role",
+    "admin": "Admin",
+    "coach": "Coach",
+    "kitchen": "Kitchen",
+    "create": "Create User"
+  },
+  "fitnessSubscriptions": {
+    "title": "Fitness Subscriptions analysis",
+    "renewal": "Fitness Subscriptions Renewal"
+  },
+  "foodSubscriptions": {
+    "title": "Food Subscriptions Analysis",
+    "renewal": "Food Subscriptions Renewal"
+  },
+  "loadingError": {
+    "title": "Error while loading data",
+    "refetch": "Refetch"
+  },
+  "createWorkout": {
+    "header": "create {{type}} workout {{slug}} in {{day}}",
+    "personSlug": "for user {{username}}",
+    "groupSlug": "for {{packageName}} package"
+  },
+  "workoutForm": {
+    "workout": "Workout",
+    "title": "Title",
+    "diff_level": "Difficulty Level",
+    "duration": "Duration",
+    "type": "Workout Type",
+    "message": "Motivational Message",
+    "desc": "Description",
+    "no_exc_sele": "No Exercises Selected",
+    "exce_sele": "{{count}} exercises selected to be in this workout",
+    "search": "Search"
+  },
+  "imagePicker": {
+    "title": "{{slug}} image",
+    "types": "available types: JPG, PNG, JPEG",
+    "pickFile": "Pick your file"
+  },
+  "vidPicker": {
+    "title": "{{slug}} Video",
+    "types": "available types: Mp4"
+  },
+  "excerciseCard": {
+    "duration": "Duration"
+  },
+  "workoutDetail": {
+    "main": "Main",
+    "settings": "Settings",
+    "level": "Level",
+    "duration": "Expected duration",
+    "craete_at": "Created at",
+    "workoutExcer": "Workout Exercise"
+  },
+  "deleteSec": {
+    "button": "Delete {{slug}}",
+    "warning": "Are you sure you want to delete this item? This action is irreversible and all associated data will be permanently lost. To proceed with the deletion, please click the delete button twice to confirm."
+  },
+  "nodata": "No {{slug}} here yet",
+  "createExc": {
+    "name": "Name",
+    "description": "Description",
+    "images": "Images",
+    "target_muscles_image": "Target muscles image",
+    "notes": "Notes",
+    "exc_vid": "Exercise Video",
+    "watting": "please wait , creating ... ",
+    "cooling_time": "Cooling Time"
+  },
+  "excDetail": {
+    "tabs": {
+      "main": "Main",
+      "settings": "Settings",
+      "leaderBoard": "Leader Board"
+    },
+    "detailPanel": {
+      "expectedDuration": "Expected Duration",
+      "exc_image": "Exercise Image",
+      "tar_mus_image": "Target Muscles Image"
+    }
+  },
+  "surveyForm": {
+    "title": "Survey Title"
+  },
+  "surveyDetail": {
+    "update": "Update Survey",
+    "question_sec": "Question Management"
+  },
+  "mealDetail": {
+    "update": "Update Meal"
+  },
+  "mealForm": {
+    "name": "Meal Name",
+    "desc": "Meal Description",
+    "calories": "Meal Calories",
+    "protein": "Protein (g)",
+    "carb": "Carbohydrates (g)",
+    "fats": "Fats (g)",
+    "fiber": "Fiber (g)",
+    "types": "Meal Types",
+    "ingredients": "Meal Ingredients",
+    "manageQun": "Manage Quantity of ingredient"
+  },
+  "ingredientForm": {
+    "title": "Ingredient Title",
+    "stock": "Stock",
+    "unit": "Unit"
+  },
+  "mealPlans": {
+    "create": "Create Meal Plan"
+  },
+  "mealPlanCard": {
+    "sub_count": "Subscription Count",
+    "calories": "Calories",
+    "desc": "This plan includes"
+  },
+  "createMealPlan": {
+    "title": "Create New Meal Plan"
+  },
+  "mealPlanForm": {
+    "title": "Title",
+    "calories": "Calories",
+    "price": "Monthly Price",
+    "types": "Meal Types"
+  },
+  "updateMealPlan": {
+    "title": "Update Meal Plan"
+  },
+  "mealTypeForm": {
+    "title": "Title"
+  },
+  "days": {
+    "saturday": "Saturday",
+    "sunday": "Sunday",
+    "monday": "Monday",
+    "tuesday": "Tuesday",
+    "wednesday": "Wednesday",
+    "thursday": "Thursday",
+    "friday": "Friday"
+  },
+  "all": "All",
+  "create_pop": {
+    "title": "Create {{slug}}"
+  },
+  "sar": "SAR",
+  "packageForm": {
+    "name": "Package Name",
+    "desc": "Package Description",
+    "type": "Package Type"
+  },
+  "pricing": {
+    "title": "Pricing Management"
+  },
+  "survey": {
+    "title": "Survey Management"
+  },
+  "error": {
+    "loadingCarDetails": "Failed to load car details",
+    "404": {
+      "title": "Oops, you're out of the gym",
+      "action": "Go to the gym"
+    }
+  },
+  "mealOrderDetail": {
+    "order_status": "Order Status",
+    "listed": "Listed",
+    "pending": "Pending",
+    "done": "Done",
+    "orderDetail": "Order Detail",
+    "orderId": "Order ID",
+    "kcal": "kcal",
+    "monthly": "Month",
+    "orderDate": "Order Date",
+    "ingredientId": "ID",
+    "ingredientName": "Ingredient Name",
+    "required": "Required Quantity",
+    "available": "Available in stock",
+    "stockInsufficient": "Ahmad afif",
+    "orderStatus": "Order Status",
+    "customer": {
+      "title": "Customer Information",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "gender": "Gender",
+      "goal": "Goal",
+      "age": "Age",
+      "dietary": "Dietary Preferences"
+    },
+    "sub": {
+      "title": "Subscription",
+      "plan": "Plan",
+      "calories": "Plan Calories",
+      "price": "Price",
+      "startDate": "Start Date",
+      "endDate": "End Date"
+    },
+    "delivery": {
+      "title": "Delivery Information",
+      "address": "Address",
+      "notes": "Delivery Notes",
+      "time": "Delivery Time"
+    },
+    "meals": {
+      "title": "Meals"
+    }
+  },
+
+  "table": {
+    "id": "ID",
+    "name": "Name",
+    "description": "Description",
+    "actions": "Actions",
+    "createdAt": "Created At",
+    "image": "Image",
+    "title": "Title",
+    "role": "Role",
+    "phone": "Phone",
+    "reps": "Reps",
+    "weight": "Weight",
+    "rank": "Rank",
+    "email": "Email",
+    "exportCSV": "Export to CSV",
+    "price": "Price",
+    "numberOfDays": "Number Of Days",
+    "question": "Question",
+    "choices": "Choices",
+    "username": "Username",
+    "packageName": "Package Name",
+    "priceName": "Price",
+    "type": "Type",
+    "groupCoaching": "Group Coaching",
+    "personCoaching": "Personalized Coaching",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "status": "Status",
+    "active": "Active",
+    "notActive": "Not Active",
+    "mealTitle": "Meal Title",
+    "subType": "Subscription Type",
+    "unit": "Unit",
+    "stock": "Stock",
+    "updateStock": "Update quantity in stock"
+  },
+  "addBanner": {
+    "button": "Craete Banner"
+  },
+  "createIngredient": {
+    "title": "Create new meal ingerdient"
+  },
+  "createQuestion": {
+    "button": "Create new question"
+  },
+  "questionForm": {
+    "question": "Question",
+    "type": "Question Type",
+    "normal": "Normal",
+    "choices": "Choices"
+  },
+  "createMeal": {
+    "title": "Create new meal"
+  },
+  "arf": "Arabic {{slug}}",
+  "unit": {
+    "kg": "Kg",
+    "g": "g",
+    "ml": "Ml",
+    "l": "L",
+    "lb": "Lb",
+    "tbsp": "Tbsp",
+    "tsp": "Tsp",
+    "pcs": "Pcs"
+  },
+  "addToStock": {
+    "new_qun": "New Quantity",
+    "title": "Update Stock Quantity",
+    "description": "This form allows you to update the stock quantity of a product. Enter the new quantity and click the save button to apply the changes. A tooltip is available for additional guidance."
+  }
+}

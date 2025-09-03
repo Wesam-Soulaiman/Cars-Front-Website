@@ -1,0 +1,101 @@
+
+
+
+:fullscreen,
+:-ms-fullscreen,
+:-moz-full-screen,
+:-webkit-full-screen {
+  background-color: #fff;
+}
+
+
+body {
+  height: 100%;
+}
+
+#root {
+  height: 100%;
+  
+}
+
+#root:fullscreen {
+  height: 100%;
+  overflow-y: auto;
+}
+
+
+.increase-brightness {
+  animation: increase-brightness 0.7s infinite alternate;
+}
+
+@keyframes increase-brightness {
+  0% {
+    filter: brightness(100%);
+  }
+
+  100% {
+    filter: brightness(40%);
+  }
+}
+
+@keyframes text-shadow-car-hover {
+  0% {
+    text-shadow: 0 0 8px rgba(229, 62, 62, 0.5);
+  }
+
+  50% {
+    text-shadow: 0 0 16px rgba(229, 62, 62, 0.8), 0 0 24px rgba(229, 62, 62, 0.6);
+  }
+
+  100% {
+    text-shadow: 0 0 8px rgba(229, 62, 62, 0.5);
+  }
+}
+
+.text-shadow-car-hover {
+  animation: text-shadow-car-hover 1.5s infinite;
+}
+
+@keyframes rotate-wheel {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-rotate-wheel {
+  animation: rotate-wheel 2s linear infinite;
+  transition: transform 0.5s ease;
+}
+
+.group:hover .animate-rotate-wheel {
+  animation-duration: 1s;
+  transform: scale(1.1);
+}
+
+@keyframes wheel-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-wheel-spin {
+  animation: wheel-spin 4s linear infinite paused;
+}
+
+.group:hover .animate-wheel-spin {
+  animation-play-state: running;
+  transition: transform 0.3s ease;
+  transform: scale(1.1) rotate(180deg);
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
